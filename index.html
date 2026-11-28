@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İsmail Dündar — Computer Engineer &amp; Full-Stack .NET Developer</title>
+  <meta name="description" content="İsmail Dündar — Bilgisayar Mühendisi ve Full-Stack .NET Developer.">
+  <meta name="color-scheme" content="dark light">
+  <script>
+    try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}
+  </script>
+  <meta name="author" content="İsmail Dündar">
+  <link rel="canonical" href="https://ismaildundar.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ismaildundar.com/">
+  <meta property="og:site_name" content="İsmail Dündar">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="İsmail Dündar — Computer Engineer &amp; Full-Stack .NET Developer">
+  <meta property="og:description" content="Bilgisayar Mühendisi ve Full-Stack .NET Yazılım Geliştirici. ASP.NET Core, React, TypeScript, MSSQL ve RAG / AI entegrasyonları.">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#09090B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2309090B'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='14' font-weight='700' letter-spacing='-0.5' fill='%23FFFFFF'%3E%C4%B0D%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="aria.skip">İçeriğe geç</a>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="navbar__logo" href="#" aria-label="İsmail Dündar">İsmail Dündar</a>
+
+      <nav aria-label="Ana gezinme" data-i18n-aria="aria.primaryNav">
+        <ul class="navbar__links">
+          <li><a class="nav-link" href="#about" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a class="nav-link" href="#experience" data-i18n="nav.experience">Deneyim</a></li>
+          <li><a class="nav-link" href="#education" data-i18n="nav.education">Eğitim</a></li>
+          <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projeler</a></li>
+          <li><a class="nav-link" href="#skills" data-i18n="nav.stack">Teknolojiler</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="lang-switch" type="button" aria-label="Dili değiştir" data-i18n-aria="aria.lang">
+          <span data-lang="tr" aria-current="true">TR</span><i aria-hidden="true"></i><span data-lang="en" aria-current="false">EN</span>
+        </button>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Temayı değiştir" data-i18n-aria="aria.theme">
+          <i data-lucide="sun" class="icon-sun" aria-hidden="true"></i>
+          <i data-lucide="moon" class="icon-moon" aria-hidden="true"></i>
+        </button>
+        <a class="btn btn--primary" href="#contact" data-i18n="nav.contact">İletişime Geç</a>
+        <button class="icon-btn navbar__menu-btn" type="button" aria-label="Menüyü aç/kapat" data-i18n-aria="aria.menu" aria-expanded="false" aria-controls="mobile-menu">
+          <i data-lucide="menu" class="icon-open" aria-hidden="true"></i>
+          <i data-lucide="x" class="icon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" data-open="false">
+      <div class="mobile-menu__inner">
+        <nav aria-label="Mobil gezinme" data-i18n-aria="aria.mobileNav">
+          <ul class="mobile-menu__list">
+            <li><a class="nav-link" href="#about" data-i18n="nav.about">Hakkımda</a></li>
+            <li><a class="nav-link" href="#experience" data-i18n="nav.experience">Deneyim</a></li>
+            <li><a class="nav-link" href="#education" data-i18n="nav.education">Eğitim</a></li>
+            <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projeler</a></li>
+            <li><a class="nav-link" href="#skills" data-i18n="nav.stack">Teknolojiler</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu__cta">
+          <a class="btn btn--primary" href="#contact" data-i18n="nav.contact">İletişime Geç</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="badge"><span class="badge__dot" aria-hidden="true"></span><span data-i18n="hero.status">Yeni mezun • Tam zamanlı yazılım geliştirme pozisyonlarına açık</span></p>
+          <h1 class="hero__title" id="hero-title" data-i18n="hero.name">İsmail Dündar</h1>
+          <p class="hero__role" data-i18n="hero.role">Bilgisayar Mühendisi &amp; Full-Stack .NET Yazılım Geliştirici</p>
+          <p class="hero__pitch" data-i18n="hero.pitch">ASP.NET Core, React, TypeScript ve MSSQL ile kurumsal ölçekte uçtan uca web uygulamaları geliştiriyorum. RAG ve yapay zekâ destekli çözümleri ölçeklenebilir backend mimarilerine entegre ediyorum.</p>
+          <div class="hero__actions">
+            <a class="btn btn--lg btn--primary" href="#projects" data-i18n="hero.ctaProjects">Projeleri İncele</a>
+            <a class="btn btn--lg" href="assets/cv/Ismail_Dundar_CV.pdf" download><i data-lucide="download" aria-hidden="true"></i><span data-i18n="hero.ctaCv">CV İndir (PDF)</span></a>
+            <ul class="social">
+              <li><a class="icon-btn icon-btn--lg" href="https://github.com/ismaildundar42" target="_blank" rel="noopener noreferrer" aria-label="GitHub profili" data-i18n-aria="hero.github"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></li>
+              <li><a class="icon-btn icon-btn--lg" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profili" data-i18n-aria="hero.linkedin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+              <li><button class="icon-btn icon-btn--lg" type="button" data-copy-email="ismail.dndr42@gmail.com" aria-label="E-posta adresini kopyala" data-i18n-aria="hero.copyEmail"><i data-lucide="mail" aria-hidden="true"></i></button></li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="spec reveal" aria-label="Engineer profile">
+          <div class="spec__header"><span class="spec__dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="spec.file">engineer.profile.json</span></div>
+          <dl class="spec__list">
+            <div class="spec__row"><dt data-i18n="spec.role">Unvan</dt><dd data-i18n="spec.roleV">Full-Stack .NET Developer</dd></div>
+            <div class="spec__row"><dt data-i18n="spec.stack">Ana Yığın</dt><dd data-i18n="spec.stackV">C# • ASP.NET Core • React • MSSQL</dd></div>
+            <div class="spec__row"><dt data-i18n="spec.arch">Mimari</dt><dd data-i18n="spec.archV">Clean Arch, REST API, RAG & AI</dd></div>
+            <div class="spec__row"><dt data-i18n="spec.current">Mevcut Pozisyon</dt><dd data-i18n="spec.currentV">Aday Mühendis @ Demir Export (Koç Topluluğu)</dd></div>
+            <div class="spec__row"><dt data-i18n="spec.edu">Eğitim</dt><dd data-i18n="spec.eduV">Bilgisayar Müh. — Gazi Üniversitesi</dd></div>
+            <div class="spec__row"><dt data-i18n="spec.loc">Lokasyon</dt><dd data-i18n="spec.locV">Konya / Ankara, Türkiye (Yerinde & Hibrit/Uzaktan)</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__index" data-i18n="about.index">01 / HAKKIMDA</p>
+          <h2 class="section__title" id="about-title" data-i18n="about.title">Mühendislik Yaklaşımım</h2>
+        </header>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p data-i18n="about.p1"></p>
+            <p data-i18n="about.p2"></p>
+          </div>
+          <ul class="highlights">
+            <li class="card reveal"><h3 class="card__title" data-i18n="about.c1t"></h3><p class="card__text" data-i18n="about.c1d"></p></li>
+            <li class="card reveal"><h3 class="card__title" data-i18n="about.c2t"></h3><p class="card__text" data-i18n="about.c2d"></p></li>
+            <li class="card reveal"><h3 class="card__title" data-i18n="about.c3t"></h3><p class="card__text" data-i18n="about.c3d"></p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__index" data-i18n="experience.index">02 / DENEYİM</p>
+          <h2 class="section__title" id="experience-title" data-i18n="experience.title">Kurumsal Deneyim &amp; Stajlar</h2>
+        </header>
+        <ol class="exp-list" id="experience-list"></ol>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__index" data-i18n="education.index">03 / EĞİTİM</p>
+          <h2 class="section__title" id="education-title" data-i18n="education.title">Akademik Geçmiş</h2>
+        </header>
+        <ul class="edu-grid" id="education-list"></ul>
+      </div>
+    </section>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__index" data-i18n="projects.index">04 / PROJELER</p>
+          <h2 class="section__title" id="projects-title" data-i18n="projects.title">Öne Çıkan Projeler &amp; Mimariler</h2>
+        </header>
+        <div class="filters reveal" role="group" aria-label="Proje kategorileri" data-i18n-aria="projects.filters">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true" data-i18n="projects.all">Tümü</button>
+          <button class="filter" type="button" data-filter="ai" aria-pressed="false" data-i18n="projects.ai">Enterprise &amp; AI</button>
+          <button class="filter" type="button" data-filter="net" aria-pressed="false" data-i18n="projects.net">.NET &amp; Architecture</button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false" data-i18n="projects.web">Web &amp; Mobile</button>
+        </div>
+        <ul class="project-grid" id="project-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__index" data-i18n="skills.index">05 / TEKNOLOJİLER</p>
+          <h2 class="section__title" id="skills-title" data-i18n="skills.title">Teknik Yetkinlikler &amp; Araçlar</h2>
+        </header>
+        <ul class="skills-grid" id="skills-list"></ul>
+      </div>
+    </section>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__index" data-i18n="contact.index">06 / İLETİŞİM</p>
+          <h2 class="section__title" id="contact-title" data-i18n="contact.title">İletişime Geçin</h2>
+        </header>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <p class="contact__intro" data-i18n="contact.intro"></p>
+            <ul class="contact-list">
+              <li class="contact-row">
+                <i data-lucide="mail" aria-hidden="true"></i>
+                <div class="contact-row__body"><p class="contact-row__label" data-i18n="contact.emailLabel">E-posta</p><a class="contact-row__value" href="mailto:ismail.dndr42@gmail.com">ismail.dndr42@gmail.com</a></div>
+                <button class="btn" type="button" data-copy-email="ismail.dndr42@gmail.com" data-i18n="contact.copy">Kopyala</button>
+              </li>
+              <li class="contact-row">
+                <i data-lucide="phone" aria-hidden="true"></i>
+                <div class="contact-row__body"><p class="contact-row__label" data-i18n="contact.phoneLabel">Telefon</p><a class="contact-row__value" href="tel:+905342195811">+90 534 219 58 11</a></div>
+              </li>
+              <li class="contact-row">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+                <div class="contact-row__body"><p class="contact-row__label" data-i18n="contact.locLabel">Lokasyon</p><p class="contact-row__value" data-i18n="contact.loc">Konya / Ankara, Türkiye</p><p class="contact-row__sub" data-i18n="contact.locSub">Yerinde, Hibrit veya Uzaktan çalışmaya uygun</p></div>
+              </li>
+            </ul>
+            <p class="contact__profiles-label" data-i18n="contact.profiles">Profiller &amp; CV</p>
+            <div class="contact__links">
+              <a class="btn btn--lg" href="https://github.com/ismaildundar42" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+              <a class="btn btn--lg" href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
+              <a class="btn btn--lg" href="assets/cv/Ismail_Dundar_CV.pdf" download><i data-lucide="download" aria-hidden="true"></i><span data-i18n="contact.cv">CV İndir (PDF)</span></a>
+            </div>
+          </div>
+
+          <!-- Form: set PORTFOLIO_DATA.contact.formEndpoint (Formspree / Web3Forms URL) in js/data.js to enable live submit.
+               With no endpoint, js/app.js falls back to a mailto: draft so submit never breaks the page. -->
+          <form class="contact-form reveal" id="contact-form" novalidate aria-labelledby="form-title">
+            <h3 class="contact-form__title" id="form-title" data-i18n="contact.form.title">Mesaj Gönder</h3>
+            <div class="field">
+              <label class="field__label" for="f-name" data-i18n="contact.form.name">Ad Soyad</label>
+              <input class="field__control" id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err" data-i18n-placeholder="contact.form.namePh" placeholder="Adınız ve soyadınız">
+              <p class="field__error" id="f-name-err"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-email" data-i18n="contact.form.email">E-posta</label>
+              <input class="field__control" id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err" data-i18n-placeholder="contact.form.emailPh" placeholder="ornek@alanadi.com">
+              <p class="field__error" id="f-email-err"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-subject" data-i18n="contact.form.subject">Konu</label>
+              <input class="field__control" id="f-subject" name="subject" type="text" required aria-describedby="f-subject-err" data-i18n-placeholder="contact.form.subjectPh" placeholder="Mesajınızın konusu">
+              <p class="field__error" id="f-subject-err"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-message" data-i18n="contact.form.message">Mesaj</label>
+              <textarea class="field__control" id="f-message" name="message" rows="5" required aria-describedby="f-message-err" data-i18n-placeholder="contact.form.messagePh" placeholder="Size nasıl yardımcı olabilirim?"></textarea>
+              <p class="field__error" id="f-message-err"></p>
+            </div>
+            <button class="btn btn--primary btn--lg contact-form__submit" type="submit" data-i18n="contact.form.submit">Mesajı Gönder</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy" data-i18n="footer.copy">© 2026 İsmail Dündar</p>
+      <div class="footer__right">
+        <p class="footer__note" data-i18n="footer.note">Semantik HTML, CSS ve Vanilla JS ile geliştirildi</p>
+        <button class="footer__top" type="button" id="back-to-top"><span data-i18n="footer.top">Yukarı çık</span> <span aria-hidden="true">↑</span></button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
