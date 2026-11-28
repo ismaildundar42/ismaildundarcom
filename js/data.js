@@ -143,11 +143,13 @@ window.PORTFOLIO_DATA = {
       toast: { copied: 'Email copied', failed: 'Could not copy' }
     }
   },
+  // logo: local file in assets/logos/ (see assets/logos/README.md). Missing file -> Lucide building-2 fallback badge.
   experience: [
     {
+      "logo": "assets/logos/demirexport.png",
       "tr": {
         "role": "Aday Mühendis",
-        "company": "Demir Export A.Ş. (Koç Holding)",
+        "company": "Demir Export A.Ş. - Koç Holding",
         "date": "Eyl 2026 – Halen",
         "location": "Ankara",
         "type": "Tam Zamanlı",
@@ -166,7 +168,7 @@ window.PORTFOLIO_DATA = {
       },
       "en": {
         "role": "Candidate Engineer",
-        "company": "Demir Export A.Ş. (Koç Holding)",
+        "company": "Demir Export A.Ş. - Koç Holding",
         "date": "Sep 2026 – Present",
         "location": "Ankara",
         "type": "Full-time",
@@ -185,11 +187,12 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
+      "logo": "assets/logos/demirexport.png",
       "tr": {
         "role": "Stajyer Full-Stack .NET Yazılım Geliştirici",
-        "company": "Kurumsal Yazılım Geliştirme Stajı",
+        "company": "Demir Export A.Ş. - Koç Holding",
         "date": "Ağu 2025 – Eyl 2025",
-        "location": "Türkiye",
+        "location": "Ankara",
         "type": "Staj",
         "bullets": [
           "20 iş günü süren zorunlu yaz stajında ASP.NET Core ve MSSQL kullanarak kurum ihtiyaçlarına yönelik yazılımların frontend ve backend mimarisini tasarlayıp kodlama."
@@ -203,9 +206,9 @@ window.PORTFOLIO_DATA = {
       },
       "en": {
         "role": "Full-Stack .NET Developer Intern",
-        "company": "Enterprise Software Development Internship",
+        "company": "Demir Export A.Ş. - Koç Holding",
         "date": "Aug 2025 – Sep 2025",
-        "location": "Türkiye",
+        "location": "Ankara",
         "type": "Internship",
         "bullets": [
           "Designed and coded the frontend and backend architecture of in-house software with ASP.NET Core and MSSQL during a mandatory 20-working-day summer internship."
@@ -219,6 +222,7 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
+      "logo": "assets/logos/qnb.png",
       "tr": {
         "role": "Şube Bilgi İşlem & Teknoloji Stajyeri",
         "company": "QNB Türkiye",
@@ -253,6 +257,7 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
+      "logo": "assets/logos/tubitak.png",
       "tr": {
         "role": "Araştırma Stajyeri (2247-C STAR Lisans Programı)",
         "company": "TÜBİTAK — VE Medya Yapım",
@@ -287,6 +292,7 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
+      "logo": "assets/logos/atiker.png",
       "tr": {
         "role": "Stajyer ERP Yazılım Geliştirici",
         "company": "Atiker Yazılım Veri İşlem A.Ş.",

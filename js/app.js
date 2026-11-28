@@ -66,13 +66,30 @@
     document.fonts?.ready.then(placePill);
   }
 
+  function logoBadge(src) {
+    const badge = el('span', 'logo');
+    badge.setAttribute('aria-hidden', 'true');
+    const fallback = () => {
+      badge.classList.add('logo--fallback');
+      badge.replaceChildren(icon('building-2'));
+      icons();
+    };
+    if (!src) { fallback(); return badge; }
+    const img = document.createElement('img');
+    img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+    img.addEventListener('error', fallback, { once: true });
+    img.src = src;
+    badge.append(img);
+    return badge;
+  }
+
   function renderExperience(lang) {
     const list = $('#experience-list');
     list.replaceChildren(...data.experience.map((item) => {
       const x = item[lang];
       const li = el('li', 'exp reveal');
       const meta = el('div', 'exp__meta');
-      meta.append(el('p', 'exp__date', x.date), el('p', 'exp__loc', x.location), tone(el('span', 'type-badge', x.type), TYPE_TONE[x.type]));
+      meta.append(el('p', 'exp__date', x.date), el('p', 'exp__loc', x.location), tone(el('span', 'type-badge', x.type), TYPE_TONE[x.type]), logoBadge(item.logo));
       const body = el('div', 'exp__body');
       const bullets = el('ul', 'exp__bullets');
       bullets.append(...x.bullets.map((b) => el('li', null, b)));
@@ -82,6 +99,7 @@
       li.append(meta, body);
       return li;
     }));
+    icons();
   }
   function renderEducation(lang) {
     const list = $('#education-list');
