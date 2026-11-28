@@ -289,8 +289,23 @@ textarea.field__control { resize: vertical; min-height: 120px; }
 /* Spec card: IDE window */
 .spec { box-shadow: inset 0 1px 0 var(--win-highlight), var(--card-shadow); }
 .spec__header { padding: 0 16px; height: 40px; gap: var(--space-4); background: var(--bg-surface-hover); }
-.spec__dots { display: inline-flex; gap: 6px; }
-.spec__dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--border-strong); }
+.spec__dots { display: inline-flex; align-items: center; gap: 8px; }
+.spec__dots i {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 12px; height: 12px; border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  font-style: normal; font-family: var(--font-sans); font-size: 9px; font-weight: 700; line-height: 1;
+  color: rgba(0, 0, 0, 0.65);
+}
+.spec__dots i:nth-child(1) { background: #FF5F56; }
+.spec__dots i:nth-child(2) { background: #FFBD2E; }
+.spec__dots i:nth-child(3) { background: #27C93F; }
+.spec__dots i::before { opacity: 0; transition: opacity var(--transition); }
+.spec__dots i:nth-child(1)::before { content: "×"; }
+.spec__dots i:nth-child(2)::before { content: "−"; }
+.spec__dots i:nth-child(3)::before { content: "+"; }
+.spec__header:hover .spec__dots i::before { opacity: 1; }
 .spec__row dt { color: var(--syn-key); }
 .spec__row dt::after { content: ":"; color: var(--text-muted); }
 .spec__row dd { color: var(--syn-str); font-family: var(--font-mono); font-size: var(--text-xs); line-height: 1.7; }
@@ -326,3 +341,8 @@ textarea.field__control { resize: vertical; min-height: 120px; }
   .reveal.is-visible { animation: none; }
   .card:hover, .exp:hover { transform: none; }
 }
+
+
+/* Long strings wrap instead of forcing horizontal scroll */
+.spec__row dd, .spec__row dt, .tag, .exp__bullets li, .card__text, .contact-row__value { overflow-wrap: anywhere; min-width: 0; }
+.tags { min-width: 0; }

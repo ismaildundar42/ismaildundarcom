@@ -73,7 +73,9 @@
 .mobile-menu__cta .btn { width: 100%; }
 
 @media (max-width: 880px) {
-  .navbar__inner { grid-template-columns: 1fr auto; }
+  .navbar__inner { grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-3); }
+  /* The desktop <nav> is a grid item; hide it entirely so it can't force a second row */
+  .navbar__inner > nav,
   .navbar__links, .navbar__actions .btn--primary { display: none; }
   .navbar .navbar__menu-btn { display: inline-flex; }
 }
@@ -159,3 +161,16 @@ html { scroll-behavior: smooth; }
 }
 
 .navbar nav { position: relative; }
+
+.navbar__inner { flex-wrap: nowrap; align-items: center; }
+.navbar__logo { white-space: nowrap; }
+.navbar__actions { flex-wrap: nowrap; }
+
+@media (max-width: 880px) {
+  .navbar__logo { font-size: 14px; }
+  .navbar__actions { gap: 6px; }
+}
+@media (max-width: 419px) {
+  :root { --gutter: 16px; }
+  .lang-switch { padding: 0 8px; gap: 6px; }
+}

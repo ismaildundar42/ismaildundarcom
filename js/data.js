@@ -7,14 +7,14 @@ window.PORTFOLIO_DATA = {
     phoneHref: 'tel:+905342195811',
     formEndpoint: '', // Formspree / Web3Forms URL; empty = mailto fallback
     github: 'https://github.com/ismaildundar42',
-    linkedin: '#'
+    linkedin: 'https://www.linkedin.com/in/ismail-d%C3%BCndar-1844b0250/'
   },
   ui: {
     tr: {
       nav: { about: 'Hakkımda', experience: 'Deneyim', education: 'Eğitim', projects: 'Projeler', stack: 'Teknolojiler', contact: 'İletişime Geç' },
       aria: { menu: 'Menüyü aç/kapat', theme: 'Temayı değiştir', lang: 'Dili değiştir', primaryNav: 'Ana gezinme', mobileNav: 'Mobil gezinme', skip: 'İçeriğe geç' },
       hero: {
-        status: 'Yeni mezun • Tam zamanlı yazılım geliştirme pozisyonlarına açık',
+        status: 'Bilgisayar Mühendisi • Yazılım geliştirme fırsatlarına açık',
         name: 'İsmail Dündar',
         role: 'Bilgisayar Mühendisi & Full-Stack .NET Yazılım Geliştirici',
         pitch: 'ASP.NET Core, React, TypeScript ve MSSQL ile kurumsal ölçekte uçtan uca web uygulamaları geliştiriyorum. RAG ve yapay zekâ destekli çözümleri ölçeklenebilir backend mimarilerine entegre ediyorum.',
@@ -36,14 +36,14 @@ window.PORTFOLIO_DATA = {
       about: {
         index: '01 / HAKKIMDA',
         title: 'Mühendislik Yaklaşımım',
-        p1: 'Konya Teknik Üniversitesi’nden yatay geçişle geldiğim Gazi Üniversitesi Bilgisayar Mühendisliği bölümünü tamamlıyorum; yatay geçişi 3.52 genel not ortalamasıyla yaptım. Şu anda Demir Export A.Ş.’de (Koç Holding) Aday Mühendis olarak kurumsal yazılım projelerinde çalışıyorum.',
-        p2: 'Clean Architecture ilkeleriyle ölçeklenebilir .NET backend’leri, modern React arayüzleri ve kurumsal yapay zekâ / RAG entegrasyonları geliştirmeye odaklanıyorum. Hedefim; okunabilir, test edilebilir ve üretimde sürdürülebilir sistemler kurmak.',
-        c1t: 'Koç Topluluğu Deneyimi',
-        c1d: 'Demir Export A.Ş. bünyesinde kurumsal uçtan uca yazılım ve AI çözümleri.',
+        p1: 'Gazi Üniversitesi Bilgisayar Mühendisliği mezunuyum. Kariyerim boyunca Koç Topluluğu bünyesindeki Demir Export A.Ş., QNB Türkiye, TÜBİTAK ve Atiker Yazılım gibi kurumsal ve Ar-Ge odaklı yapılarda aktif görev alarak kurumsal yazılım geliştirme kültürünü sahada edindim.',
+        p2: 'C#, .NET / ASP.NET Core, RESTful Web API, Entity Framework Core, Identity / JWT / RBAC, React.js / TypeScript ve Microsoft SQL Server teknolojileriyle Clean Architecture prensiplerine uygun, uçtan uca ölçeklenebilir sistemler geliştiriyorum. Ayrıca Docker, Azure ve Git/GitHub altyapılarının yanı sıra RAG, Semantik Arama ve Prompt Engineering ile yapay zekâ destekli kurumsal çözümler üretiyorum.',
+        c1t: 'Kurumsal Saha Deneyimi',
+        c1d: 'Koç Holding (Demir Export), QNB Türkiye ve Atiker Yazılım bünyesinde kurumsal yazılım süreçleri.',
         c2t: 'TÜBİTAK 2247-C STAR',
-        c2d: 'Derin öğrenme ve akustik veri analizi üzerine Ar-Ge lisans bursiyerliği.',
-        c3t: 'Üretim Odaklı Mimari',
-        c3d: 'Clean Architecture, CQRS, güvenlik ve ölçeklenebilir API tasarımı.'
+        c2d: 'Derin öğrenme ve akustik veri analizi üzerine Ar-Ge lisans araştırma deneyimi.',
+        c3t: 'Full-Stack .NET & AI Mimarisi',
+        c3d: 'Clean Architecture, ASP.NET Core, React/TypeScript ve RAG/LLM tabanlı ölçeklenebilir sistemler.'
       },
       experience: { index: '02 / DENEYİM', title: 'Kurumsal Deneyim & Stajlar' },
       education: { index: '03 / EĞİTİM', title: 'Akademik Geçmiş' },
@@ -73,14 +73,14 @@ window.PORTFOLIO_DATA = {
           errSend: 'Mesaj gönderilemedi. Lütfen e-posta ile ulaşın.'
         }
       },
-      footer: { copy: '© 2026 İsmail Dündar', top: 'Yukarı çık', note: 'Semantik HTML, CSS ve Vanilla JS ile geliştirildi' },
+      footer: { copy: '© 2026 İsmail Dündar', top: 'Yukarı çık' },
       toast: { copied: 'E-posta kopyalandı', failed: 'Kopyalanamadı' }
     },
     en: {
       nav: { about: 'About', experience: 'Experience', education: 'Education', projects: 'Projects', stack: 'Stack', contact: 'Get in touch' },
       aria: { menu: 'Toggle menu', theme: 'Toggle theme', lang: 'Switch language', primaryNav: 'Primary', mobileNav: 'Mobile', skip: 'Skip to content' },
       hero: {
-        status: 'Computer Engineer • Open to full-time software engineering roles',
+        status: 'Computer Engineer • Open to software engineering opportunities',
         name: 'İsmail Dündar',
         role: 'Computer Engineer & Full-Stack .NET Software Developer',
         pitch: 'I build end-to-end enterprise web applications with ASP.NET Core, React, TypeScript and MSSQL. I integrate RAG and AI-assisted solutions into scalable backend architectures.',
@@ -102,14 +102,14 @@ window.PORTFOLIO_DATA = {
       about: {
         index: '01 / ABOUT',
         title: 'My Engineering Approach',
-        p1: 'I am completing my Computer Engineering degree at Gazi University, after a lateral transfer from Konya Technical University with a 3.52 GPA. I currently work as a Candidate Engineer at Demir Export A.Ş. (Koç Holding) on enterprise software projects.',
-        p2: 'I focus on scalable .NET backends built on Clean Architecture, modern React frontends, and enterprise AI / RAG integrations. My goal is to ship systems that are readable, testable and maintainable in production.',
-        c1t: 'Koç Group Experience',
-        c1d: 'Enterprise end-to-end software and AI solutions at Demir Export A.Ş.',
+        p1: 'I am a Computer Engineering graduate from Gazi University. Throughout my career, I have gained hands-on enterprise software engineering experience within leading corporate and R&D organizations including Demir Export (Koç Holding), QNB Türkiye, TÜBİTAK, and Atiker Yazılım.',
+        p2: 'I build scalable, end-to-end systems following Clean Architecture principles using C#, .NET / ASP.NET Core, RESTful Web API, Entity Framework Core, Identity / JWT / RBAC, React.js / TypeScript, and Microsoft SQL Server. Alongside Docker, Azure, and Git/GitHub workflows, I specialize in integrating RAG, Semantic Search, and Prompt Engineering into enterprise applications.',
+        c1t: 'Enterprise Track Record',
+        c1d: 'Hands-on corporate software development at Demir Export (Koç Holding), QNB Türkiye, and Atiker Yazılım.',
         c2t: 'TÜBİTAK 2247-C STAR',
-        c2d: 'Undergraduate R&D scholar working on deep learning and acoustic data analysis.',
-        c3t: 'Production-Minded Architecture',
-        c3d: 'Clean Architecture, CQRS, security and scalable API design.'
+        c2d: 'R&D undergraduate research experience on deep learning and acoustic data analysis.',
+        c3t: 'Full-Stack .NET & AI Architecture',
+        c3d: 'Scalable systems built with Clean Architecture, ASP.NET Core, React/TypeScript, and RAG/LLM pipelines.'
       },
       experience: { index: '02 / EXPERIENCE', title: 'Experience & Internships' },
       education: { index: '03 / EDUCATION', title: 'Education' },
@@ -139,7 +139,7 @@ window.PORTFOLIO_DATA = {
           errSend: 'Message could not be sent. Please email me directly.'
         }
       },
-      footer: { copy: '© 2026 İsmail Dündar', top: 'Back to top', note: 'Built with semantic HTML, CSS & Vanilla JS' },
+      footer: { copy: '© 2026 İsmail Dündar', top: 'Back to top' },
       toast: { copied: 'Email copied', failed: 'Could not copy' }
     }
   },
