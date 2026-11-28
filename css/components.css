@@ -365,3 +365,16 @@ textarea.field__control { resize: vertical; min-height: 120px; }
   color: #60A5FA;
 }
 [data-theme="light"] .exp__company { color: #1D4ED8; }
+
+
+/* Education: single prominent card */
+.edu { padding: 32px; }
+.edu__head { display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6); }
+.edu__titles { min-width: 0; }
+.edu__head .edu__inst { margin: 0 0 2px; font-size: 1.25rem; }
+.edu__head .edu__degree { margin: 0; }
+.edu__meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-4); margin-bottom: var(--space-4); }
+.edu__meta .edu__date { margin: 0; }
+.edu__note { max-width: 68ch; }
+.logo--lg { width: 52px; height: 52px; margin-top: 0; }
+@media (max-width: 880px) { .edu { padding: 24px; } }

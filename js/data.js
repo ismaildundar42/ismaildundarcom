@@ -5,7 +5,8 @@ window.PORTFOLIO_DATA = {
     email: 'ismail.dndr42@gmail.com',
     phone: '+90 534 219 58 11',
     phoneHref: 'tel:+905342195811',
-    formEndpoint: '', // Formspree / Web3Forms URL; empty = mailto fallback
+    formEndpoint: 'https://api.web3forms.com/submit', // empty = mailto fallback
+    accessKey: '45baf5c5-384d-4fa5-8778-876dca209098', // Web3Forms public access key (recipient is bound to the key)
     github: 'https://github.com/ismaildundar42',
     linkedin: 'https://www.linkedin.com/in/ismail-d%C3%BCndar-1844b0250/'
   },
@@ -66,7 +67,7 @@ window.PORTFOLIO_DATA = {
           email: 'E-posta', emailPh: 'ornek@alanadi.com',
           subject: 'Konu', subjectPh: 'Mesajınızın konusu',
           message: 'Mesaj', messagePh: 'Size nasıl yardımcı olabilirim?',
-          submit: 'Mesajı Gönder', sending: 'Gönderiliyor…',
+          submit: 'Mesajı Gönder', sending: 'Gönderiliyor...',
           errRequired: 'Bu alan zorunludur.', errEmail: 'Geçerli bir e-posta adresi girin.',
           okSent: 'Mesajınız iletildi. Teşekkürler, en kısa sürede dönüş yapacağım.',
           okMailto: 'E-posta uygulamanız açılıyor. Açılmazsa doğrudan ismail.dndr42@gmail.com adresine yazabilirsiniz.',
@@ -132,7 +133,7 @@ window.PORTFOLIO_DATA = {
           email: 'Email', emailPh: 'name@example.com',
           subject: 'Subject', subjectPh: 'What is this about?',
           message: 'Message', messagePh: 'How can I help?',
-          submit: 'Send Message', sending: 'Sending…',
+          submit: 'Send Message', sending: 'Sending...',
           errRequired: 'This field is required.', errEmail: 'Enter a valid email address.',
           okSent: 'Your message has been sent. Thank you, I will reply soon.',
           okMailto: 'Opening your email app. If nothing happens, write directly to ismail.dndr42@gmail.com.',
@@ -517,35 +518,20 @@ window.PORTFOLIO_DATA = {
   ],
   education: [
     {
+      "logo": "assets/logos/gazi.png",
       "tr": {
         "institution": "Gazi Üniversitesi",
         "degree": "Bilgisayar Mühendisliği (Lisans)",
-        "date": "2024 – 2026",
+        "date": "2022 – 2026",
         "gpa": "GANO: 3.25",
-        "note": "Yatay geçiş ile kabul ve lisans eğitiminin tamamlanması."
+        "note": "Lisans Eğitimi • Ankara"
       },
       "en": {
         "institution": "Gazi University",
-        "degree": "Computer Engineering (B.Sc.)",
-        "date": "2024 – 2026",
+        "degree": "B.Sc. in Computer Engineering",
+        "date": "2022 – 2026",
         "gpa": "GPA: 3.25",
-        "note": "Admitted via lateral transfer and completing the undergraduate degree."
-      }
-    },
-    {
-      "tr": {
-        "institution": "Konya Teknik Üniversitesi",
-        "degree": "Bilgisayar Mühendisliği (Lisans)",
-        "date": "2022 – 2024",
-        "gpa": "GANO: 3.52",
-        "note": "Temel bilgisayar mühendisliği ve algoritma eğitimi; 3.52 GANO ile Gazi Üniversitesi'ne yatay geçiş."
-      },
-      "en": {
-        "institution": "Konya Technical University",
-        "degree": "Computer Engineering (B.Sc.)",
-        "date": "2022 – 2024",
-        "gpa": "GPA: 3.52",
-        "note": "Foundations of computer engineering and algorithms; lateral transfer to Gazi University with a 3.52 GPA."
+        "note": "Undergraduate Degree • Ankara"
       }
     }
   ]

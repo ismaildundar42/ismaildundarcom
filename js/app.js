@@ -66,12 +66,12 @@
     document.fonts?.ready.then(placePill);
   }
 
-  function logoBadge(src) {
-    const badge = el('span', 'logo');
+  function logoBadge(src, iconName = 'building-2', extra = '') {
+    const badge = el('span', 'logo' + (extra ? ' ' + extra : ''));
     badge.setAttribute('aria-hidden', 'true');
     const fallback = () => {
       badge.classList.add('logo--fallback');
-      badge.replaceChildren(icon('building-2'));
+      badge.replaceChildren(icon(iconName));
       icons();
     };
     if (!src) { fallback(); return badge; }
@@ -106,11 +106,16 @@
     list.replaceChildren(...data.education.map((item) => {
       const x = item[lang];
       const li = el('li', 'card edu reveal');
-      const top = el('div', 'edu__top');
-      top.append(el('p', 'edu__date', x.date), el('span', 'type-badge type-badge--mono', x.gpa));
-      li.append(top, el('h3', 'card__title edu__inst', x.institution), el('p', 'edu__degree', x.degree), el('p', 'card__text', x.note));
+      const head = el('div', 'edu__head');
+      const titles = el('div', 'edu__titles');
+      titles.append(el('h3', 'card__title edu__inst', x.institution), el('p', 'edu__degree', x.degree));
+      head.append(logoBadge(item.logo, 'graduation-cap', 'logo--lg'), titles);
+      const meta = el('div', 'edu__meta');
+      meta.append(el('p', 'edu__date', x.date), el('span', 'type-badge type-badge--mono', x.gpa));
+      li.append(head, meta, el('p', 'card__text edu__note', x.note));
       return li;
     }));
+    icons();
   }
 
   let activeFilter = 'all';
@@ -199,14 +204,30 @@
       const endpoint = data.contact.formEndpoint;
       if (endpoint) {
         btn.disabled = true;
+        btn.textContent = t.sending;
         try {
-          const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(v) });
-          if (!res.ok) throw new Error(String(res.status));
+          const res = await fetch(endpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              access_key: data.contact.accessKey,
+              subject: '[ismaildundar] ' + v.subject,
+              from_name: 'ismaildundar Portfolio',
+              name: v.name,
+              email: v.email,
+              message: v.message
+            })
+          });
+          const json = await res.json().catch(() => ({}));
+          if (!res.ok || json.success === false) throw new Error(json.message || String(res.status));
           form.reset();
           status.textContent = t.okSent; status.dataset.state = 'ok';
         } catch {
           status.textContent = t.errSend; status.dataset.state = 'error';
-        } finally { btn.disabled = false; }
+        } finally {
+          btn.disabled = false;
+          btn.textContent = data.ui[root.lang].contact.form.submit;
+        }
       } else {
         const body = `${v.message}\n\n— ${v.name} <${v.email}>`;
         window.location.href = `mailto:${data.contact.email}?subject=${encodeURIComponent(v.subject)}&body=${encodeURIComponent(body)}`;
