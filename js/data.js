@@ -12,6 +12,10 @@ window.PORTFOLIO_DATA = {
   },
   ui: {
     tr: {
+      meta: {
+        title: 'İsmail Dündar — Bilgisayar Mühendisi & Full-Stack .NET Yazılım Geliştirici',
+        description: 'Gazi Üniversitesi Bilgisayar Mühendisi İsmail Dündar. ASP.NET Core, C#, React, TypeScript, MSSQL ve RAG/AI mimarileriyle kurumsal yazılım geliştirme portfolyosu ve projeleri.'
+      },
       nav: { about: 'Hakkımda', experience: 'Deneyim', education: 'Eğitim', projects: 'Projeler', stack: 'Teknolojiler', contact: 'İletişime Geç' },
       aria: { menu: 'Menüyü aç/kapat', theme: 'Temayı değiştir', lang: 'Dili değiştir', primaryNav: 'Ana gezinme', mobileNav: 'Mobil gezinme', skip: 'İçeriğe geç' },
       hero: {
@@ -23,7 +27,7 @@ window.PORTFOLIO_DATA = {
         ctaCv: 'CV İndir (PDF)',
         github: 'GitHub profili',
         linkedin: 'LinkedIn profili',
-        copyEmail: 'E-posta adresini kopyala'
+        copyEmail: 'E-posta Gönder (ismldundardev@gmail.com)'
       },
       spec: {
         file: 'engineer.profile.json',
@@ -78,6 +82,10 @@ window.PORTFOLIO_DATA = {
       toast: { copied: 'E-posta kopyalandı', failed: 'Kopyalanamadı' }
     },
     en: {
+      meta: {
+        title: 'İsmail Dündar — Computer Engineer & Full-Stack .NET Software Developer',
+        description: 'Computer Engineer İsmail Dündar (Gazi University). Enterprise software engineering portfolio and projects built with ASP.NET Core, C#, React, TypeScript, MSSQL, and RAG/AI architectures.'
+      },
       nav: { about: 'About', experience: 'Experience', education: 'Education', projects: 'Projects', stack: 'Stack', contact: 'Get in touch' },
       aria: { menu: 'Toggle menu', theme: 'Toggle theme', lang: 'Switch language', primaryNav: 'Primary', mobileNav: 'Mobile', skip: 'Skip to content' },
       hero: {
@@ -89,7 +97,7 @@ window.PORTFOLIO_DATA = {
         ctaCv: 'Download CV (PDF)',
         github: 'GitHub profile',
         linkedin: 'LinkedIn profile',
-        copyEmail: 'Copy email address'
+        copyEmail: 'Send Email (ismldundardev@gmail.com)'
       },
       spec: {
         file: 'engineer.profile.json',

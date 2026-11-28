@@ -268,6 +268,15 @@
   function setLang(lang) {
     const t = data.ui[lang];
     root.lang = lang;
+    if (t.meta) {
+      document.title = t.meta.title;
+      const setMeta = (sel, val) => { const m = $(sel); if (m && val) m.setAttribute('content', val); };
+      setMeta('meta[name="description"]', t.meta.description);
+      setMeta('meta[property="og:title"]', t.meta.title);
+      setMeta('meta[property="og:description"]', t.meta.description);
+      setMeta('meta[name="twitter:title"]', t.meta.title);
+      setMeta('meta[name="twitter:description"]', t.meta.description);
+    }
     renderExperience(lang);
     renderEducation(lang);
     renderProjects(lang);
@@ -279,7 +288,10 @@
     });
     $$('[data-i18n-aria]').forEach((el) => {
       const val = el.dataset.i18nAria.split('.').reduce((o, k) => o?.[k], t);
-      if (val) el.setAttribute('aria-label', val);
+      if (val) {
+        el.setAttribute('aria-label', val);
+        if (el.hasAttribute('title')) el.setAttribute('title', val);
+      }
     });
     $$('[data-i18n-placeholder]').forEach((el) => {
       const val = el.dataset.i18nPlaceholder.split('.').reduce((o, k) => o?.[k], t);
